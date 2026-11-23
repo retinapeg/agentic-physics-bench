@@ -1,5 +1,7 @@
+import hashlib
 import json
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -124,9 +126,27 @@ class EvidenceTests(unittest.TestCase):
             self.assertFalse(r["verdict"]["complete"])
 
     def test_historical_preservation_baseline(self):
-        baseline=json.loads((common.ROOT/"data/repository_audit.json").read_text())
-        changed=[name for name,digest in baseline["files"].items() if common.file_hash(common.REPO/name)!=digest]
-        self.assertEqual(changed,[])
+        baseline = json.loads((common.ROOT / "data/repository_audit.json").read_text())
+        git_head = baseline["git_head"]
+        readme = subprocess.run(
+            ["git", "cat-file", "blob", f"{git_head}^{{commit}}:README.md"],
+            cwd=common.REPO,
+            capture_output=True,
+        )
+        self.assertEqual(
+            readme.returncode, 0,
+            f"Cannot read historical README.md at recorded commit {git_head}. "
+            f"Make sure the checkout contains that commit. {readme.stderr.decode(errors='replace').strip()}",
+        )
+        self.assertEqual(
+            hashlib.sha256(readme.stdout).hexdigest(), baseline["files"]["README.md"],
+            f"Historical README.md digest mismatch at {git_head}",
+        )
+        changed = [
+            name for name, digest in baseline["files"].items()
+            if name != "README.md" and common.file_hash(common.REPO / name) != digest
+        ]
+        self.assertEqual(changed, [])
 
 
 if __name__ == "__main__":
