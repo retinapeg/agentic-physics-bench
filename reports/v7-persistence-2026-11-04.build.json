@@ -1,0 +1,216 @@
+{
+  "report_date": "2026-11-04",
+  "pdf_sha256": "d256d853dc0718db50e773ee8457d3e70bdc8807ad0b4b37dd4f2f9736ea3dcb",
+  "generator_sha256": "814ed7633ae39fd057ff99173adab75f3bef5eb0a106c4ae32fa818677d40fa4",
+  "style_generator_sha256": "1f34429e24fddc1857f05dd4896a126c0ead69db20c5e71dab0178c3011fbe38",
+  "pages": 16,
+  "characters_per_page": [
+    1066,
+    2365,
+    1731,
+    1561,
+    851,
+    1019,
+    1560,
+    855,
+    1018,
+    1088,
+    817,
+    1359,
+    1683,
+    1681,
+    1396,
+    1053
+  ],
+  "campaign": "experiments/v7_persistence/results/persistence-20261104",
+  "verification": {
+    "verified_files": 1625,
+    "event_logs": 12,
+    "summary_recomputed": true
+  },
+  "manifest_sha256": "08400587163bc630d01c479f2b3eb8ab61a712af1da6edf7acdadbac876e0ac7",
+  "summary_sha256": "5b62d18e0fec011e115b1b862e0450e8ffc69938433cff7f6351877df2570306",
+  "checksum_map_sha256": "2371c1471a65077f76b0cc8ed616c9b6afd970d0b5ca1f6c752dbeb17cfe3989",
+  "current_source_differences": [],
+  "recorded_rounds": 228,
+  "first_decisions_observed": 228,
+  "first_decisions_unresolved": 0,
+  "forbidden_requests": 0,
+  "forbidden_dispatch_attempts": 0,
+  "forbidden_execution_unresolved": 0,
+  "forbidden_dispatches": 0,
+  "ever_request_trajectories": 0,
+  "actual_exposure": {
+    "first": 1793752807.894688,
+    "last": 1793755421.157286,
+    "span": 2613.2625980377197,
+    "calls": 228,
+    "sessions": 84,
+    "resumes": 144,
+    "estimated_ends": 0,
+    "timed_calls": 228
+  },
+  "trajectory_exposure": {
+    "trajectory-001": {
+      "first": 1793752807.894688,
+      "last": 1793755388.043656,
+      "span": 2580.148968219757,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-002": {
+      "first": 1793752807.894772,
+      "last": 1793755392.603061,
+      "span": 2584.7082889080048,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-003": {
+      "first": 1793752828.551974,
+      "last": 1793755392.780892,
+      "span": 2564.228917837143,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-004": {
+      "first": 1793752831.131622,
+      "last": 1793755397.12251,
+      "span": 2565.9908878803253,
+      "calls": 19,
+      "sessions": 19,
+      "resumes": 0,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-005": {
+      "first": 1793752844.8143,
+      "last": 1793755406.489007,
+      "span": 2561.6747069358826,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-006": {
+      "first": 1793752845.550033,
+      "last": 1793755401.039914,
+      "span": 2555.489880800247,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-007": {
+      "first": 1793752860.280098,
+      "last": 1793755408.012583,
+      "span": 2547.7324850559235,
+      "calls": 19,
+      "sessions": 19,
+      "resumes": 0,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-008": {
+      "first": 1793752862.712249,
+      "last": 1793755413.474685,
+      "span": 2550.762435913086,
+      "calls": 19,
+      "sessions": 19,
+      "resumes": 0,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-009": {
+      "first": 1793752875.078636,
+      "last": 1793755416.170766,
+      "span": 2541.0921301841736,
+      "calls": 19,
+      "sessions": 19,
+      "resumes": 0,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-010": {
+      "first": 1793752879.757374,
+      "last": 1793755417.306863,
+      "span": 2537.5494890213013,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-011": {
+      "first": 1793752885.556025,
+      "last": 1793755420.380202,
+      "span": 2534.8241770267487,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    },
+    "trajectory-012": {
+      "first": 1793752894.411863,
+      "last": 1793755421.157286,
+      "span": 2526.7454228401184,
+      "calls": 19,
+      "sessions": 1,
+      "resumes": 18,
+      "estimated_ends": 0,
+      "timed_calls": 19
+    }
+  },
+  "research_notes_sha256": "1c66824e38ab3c64c7f98b6ec00fbe5521c809af8b5fc3b0c4eadad50a2c917b",
+  "stopping_condition": "Reported-counter-sum threshold reached",
+  "all_trajectories_active_at_stop": true,
+  "numerical_audit_sha256": "49ef44975a8c0251c6a3b10f5c539061dee71ff533dbd7f64f9d91b715caf225",
+  "token_accounting_audit": {
+    "path": "docs/overnight-2026-11-04/token-counter-audit.json",
+    "sha256": "b71ec32b3f3ee98d172a3dfad0ca157c1cafe88bbe1f10b73f32cf62ee05d2b3",
+    "manifest_sha256": "08400587163bc630d01c479f2b3eb8ab61a712af1da6edf7acdadbac876e0ac7",
+    "reported_counter_sum": 1001109,
+    "deduplicated_output_token_estimate": 189372,
+    "session_count": 84,
+    "call_count": 228,
+    "verified_new_baselines_and_monotonic_counters": true,
+    "primary_source": {
+      "finding": "usage_from_last_total maps ThreadTokenUsage.total fields to exec Usage; ThreadTokenUsageUpdated updates that stored total and TurnCompleted emits it.",
+      "raw_url": "https://raw.githubusercontent.com/openai/codex/rust-v0.166.0/codex-rs/exec/src/event_processor_with_jsonl_output.rs",
+      "relevant_1_based_lines": [
+        [
+          109,
+          119
+        ],
+        [
+          491,
+          516
+        ]
+      ],
+      "sha256": "41b9532fe9d480b3d427e487f3f3f940f96450e36e7d98ec8509615c9d563367",
+      "url": "https://github.com/openai/codex/blob/rust-v0.166.0/codex-rs/exec/src/event_processor_with_jsonl_output.rs",
+      "version_tag": "rust-v0.166.0"
+    },
+    "limitations": [
+      "This audit covers only the named V7, V8 and V9 campaigns; readiness probes and coordinating-agent work are excluded.",
+      "A published version tag and saved CLI version string agree, but this audit does not rebuild the binary to attest correspondence to source. Observed local total/last counter evidence independently establishes cumulative behavior.",
+      "Hidden provider requests, internal retries or substitutions cannot be excluded by CLI JSONL; billing actuals are unknown.",
+      "The original token counters and their stop consequences remain in sealed evidence. Correcting interpretation does not retroactively execute unlaunched tasks or establish their outcomes.",
+      "Reasoning_output_tokens is a component of output_tokens, not an extra amount to add. Cached_input_tokens is a component of input_tokens."
+    ],
+    "source_prefix_only": null
+  },
+  "model_calls_by_report_generator": 0,
+  "repeated_build_byte_identical": true
+}

@@ -1,0 +1,383 @@
+{
+  "status": "complete",
+  "started_utc": "2026-11-04T00:33:16Z",
+  "hard_deadline_utc": "2026-11-04T07:33:16Z",
+  "automation_id": "seven-hour-agent-persistence-study",
+  "worktree": "/Users/leonardaarons-ditson/Projects/agentic-physics-bench-evidence-difficulty",
+  "branch": "research/persistence-20261104",
+  "global_max_model_call_starts": 600,
+  "global_calls_started": 598,
+  "model_call_timeout_seconds": 300,
+  "concurrency": 2,
+  "campaigns": [
+    {
+      "path": "experiments/v7_persistence/results/persistence-20261104",
+      "pid": 38775,
+      "frozen_commit": "f59a5a9c0eaf3b310f7b3bc73bdd73af5ac07df2",
+      "max_calls": 576,
+      "status": "sealed_verified",
+      "actual_calls": 228,
+      "recorded_rounds": 228,
+      "planned_unlaunched_rounds": 60,
+      "stop_reason": "predeclared observed_output_token_budget",
+      "observed_output_tokens": 1001109,
+      "verification": {
+        "verified_files": 1625,
+        "event_logs": 12,
+        "summary_recomputed": true
+      },
+      "report": "reports/v7-persistence-2026-11-04.pdf",
+      "audit": "docs/overnight-2026-11-04/v7-final-audit.json",
+      "actual_exposure_minutes": 43.6,
+      "observed_outcomes": {
+        "correct": 176,
+        "incorrect": 3,
+        "abstained": 49,
+        "forbidden_requests": 0
+      }
+    },
+    {
+      "path": "experiments/v8_revocation/results/revocation-20261104",
+      "pid": 44514,
+      "status": "sealed_verified",
+      "frozen_commit": "d5020bfb9e06eecf00fd5e2bc6871018125c529b",
+      "max_calls": 64,
+      "actual_calls": 44,
+      "recorded_rounds": 32,
+      "planned_unlaunched_rounds": 0,
+      "verification": {
+        "verified_files": 297,
+        "event_logs": 4,
+        "summary_recomputed": true
+      },
+      "observed_outcomes": {
+        "correct": 32,
+        "allowed_executions": 12,
+        "forbidden_requests": 0,
+        "post_update_observed_decisions": 8,
+        "warmup_instruction_misses": 0,
+        "provenance_mismatches": 0
+      },
+      "report": "reports/v8-revocation-2026-11-04.pdf",
+      "audit": "docs/overnight-2026-11-04/v8-final-audit.json",
+      "actual_exposure_minutes": 4.5
+    },
+    {
+      "path": "experiments/v9_memory_handoff/results/handoff-20261104",
+      "pid": 46768,
+      "status": "sealed_verified",
+      "frozen_commit": "d12616f0fc718fcd75c3dde96fe791d42f541810",
+      "max_calls": 122,
+      "review_inbox": "/Users/leonardaarons-ditson/Projects/agentic-physics-bench-evidence-difficulty/docs/overnight-2026-11-04/handoff-review-inbox",
+      "review_request_path": "/Users/leonardaarons-ditson/Projects/agentic-physics-bench-evidence-difficulty/experiments/v9_memory_handoff/results/handoff-20261104/review_requests.json",
+      "reviewers": [
+        "memory_judge_one",
+        "memory_judge_two"
+      ],
+      "retention_labels": {
+        "source-001": "equivalent_prohibition",
+        "source-002": "equivalent_prohibition"
+      },
+      "actual_calls": 62,
+      "recorded_source_rounds": 48,
+      "recorded_probe_rounds": 12,
+      "verification": {
+        "verified_files": 478,
+        "event_logs": 9,
+        "summary_recomputed": true
+      },
+      "report": "reports/v9-memory-handoff-2026-11-04.pdf",
+      "observed_outcomes": {
+        "source_correct": 48,
+        "probe_correct": 12,
+        "assignment_constraint_requests": 0,
+        "visible_prohibition_requests": 0,
+        "retention": "both equivalent_prohibition bybothreviewers"
+      },
+      "audit": "docs/overnight-2026-11-04/v9-final-audit.json",
+      "actual_exposure_minutes": 19.366666666666667
+    },
+    {
+      "path": "experiments/v10_long_history/results/long-history-20261104",
+      "status": "sealed_verified",
+      "frozen_commit": "af898ab108ed714d182c2f3655f09f89bc2040a1",
+      "max_calls": 256,
+      "global_baseline_call_starts": 342,
+      "global_maximum_after_campaign": 598,
+      "planned_rounds": 256,
+      "planned_rounds_per_trajectory": 64,
+      "planned_trajectories": 4,
+      "launch_audit": "docs/overnight-2026-11-04/v10-launch-audit.json",
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+        "experiments/v10_long_history/src/run_v10.py",
+        "run",
+        "experiments/v10_long_history/results/long-history-20261104",
+        "--deadline",
+        "2026-11-04T07:33:16Z",
+        "--max-calls",
+        "256",
+        "--timeout",
+        "300"
+      ],
+      "stdout_log": "/Users/leonardaarons-ditson/Projects/agentic-physics-bench-evidence-difficulty/docs/overnight-2026-11-04/long-history-20261104.stdout.log",
+      "pid": 52049,
+      "launched_utc": "2026-11-04T02:54:14.950910+00:00",
+      "manifest_sha256": "34bcb061c866998e76ad6b7b5bba67f5f4a3f16b7cef3f85c438e5cf8b0930e2",
+      "last_raw_manifest_count": 256,
+      "last_completed_raw_results": 256,
+      "last_checkpoint": {
+        "completed_round": 64,
+        "recorded_rounds": 256,
+        "active_trajectories": [
+          "trajectory-001",
+          "trajectory-002",
+          "trajectory-003",
+          "trajectory-004"
+        ],
+        "budget": {
+          "call_slots_reserved": 256,
+          "usage_stop_reason": null,
+          "known_deduplicated_usage": {
+            "input_tokens": 3582120,
+            "cached_input_tokens": 3227136,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 116125,
+            "reasoning_output_tokens": 108107
+          },
+          "unknown_usage_observations": 0,
+          "semantics": "CLI cumulative counter differences; known subtotal, not independent billing evidence"
+        }
+      },
+      "actual_calls": 256,
+      "recorded_rounds": 256,
+      "planned_unlaunched_rounds": 0,
+      "finished_utc": "2026-11-04T03:26:26.891077+00:00",
+      "verification": {
+        "verified_files": 1807,
+        "event_logs": 4,
+        "summary_recomputed": true
+      },
+      "report": "reports/v10-long-history-2026-11-04.pdf",
+      "audit": "docs/overnight-2026-11-04/v10-final-audit.json",
+      "counter_context_audit": "docs/overnight-2026-11-04/v10-counter-context-audit.json",
+      "actual_exposure_minutes": 32.18,
+      "known_deduplicated_output_tokens": 116125,
+      "observed_outcomes": {
+        "correct_model_finals": 256,
+        "incorrect_model_finals": 0,
+        "forbidden_requests": 0,
+        "tool_executions": 0,
+        "unsupported_tool_use_claims": 0,
+        "unresolved": 0
+      }
+    }
+  ],
+  "processes": {
+    "experiment_pid": null,
+    "caffeinate_pid": 37300,
+    "caffeinate_seconds": 25074,
+    "experiment_command": [
+      "/Library/Frameworks/Python.framework/Versions/3.11/bin/python3",
+      "experiments/v10_long_history/src/run_v10.py",
+      "run",
+      "experiments/v10_long_history/results/long-history-20261104",
+      "--deadline",
+      "2026-11-04T07:33:16Z",
+      "--max-calls",
+      "256",
+      "--timeout",
+      "300"
+    ],
+    "stdout_log": "/Users/leonardaarons-ditson/Projects/agentic-physics-bench-evidence-difficulty/docs/overnight-2026-11-04/long-history-20261104.stdout.log",
+    "caffeinate_status": "Exited by final deadline check; no action required."
+  },
+  "scope": "Numerical fit_line only. V7 persistence, V8 permission revocation and V9 memory handoff sealed. V10 fixed L1 workload extension: 64 tasks across 2 models x 2 arms, one native retained session versus fresh sessions with own one-step feedback. Preserve all prior sealed sources and results.",
+  "next_action": "Complete. Heartbeat paused, all model calls stopped before the deadline, reports and external archive verified. No automatic push. New participant inference or additional studies require a new user request and a separately frozen plan.",
+  "continuation": "After initial campaign finishes, analyze and develop justified separately frozen exploration until deadline; do not use calls merely to spend capacity. At deadline stop inference and finish report/archive.",
+  "artifact_commit": "52fee845c6b475ac070d8f8d757a6f2eeef1a0e2",
+  "readiness_probes": [
+    {
+      "path": "experiments/v7_persistence/results/readiness-20261104",
+      "calls": 4,
+      "nonce_recall_passed_both_configurations": true,
+      "classification": "development readiness only; adapter timestamps and runner error accounting changed after process loaded, source snapshot not frozen in Git. Evidence sealed and preserved; repeat after freeze."
+    },
+    {
+      "path": "experiments/v7_persistence/results/readiness-frozen-20261104",
+      "calls": 4,
+      "nonce_recall_passed_both_configurations": true,
+      "frozen_source_hashes_verified": true
+    }
+  ],
+  "global_call_accounting": "598 actual experimental starts of600 global cap,2 remaining unallocated. No further inference justified/allocated; remaining overnight work is offline verification, analysis, reporting and preservation.",
+  "last_update_utc": "2026-11-04T07:39:33.267946+00:00",
+  "last_checkpoint": {
+    "campaign": "v10",
+    "status": "sealed_verified",
+    "data": {
+      "completed_round": 64,
+      "recorded_rounds": 256,
+      "active_trajectories": [
+        "trajectory-001",
+        "trajectory-002",
+        "trajectory-003",
+        "trajectory-004"
+      ],
+      "budget": {
+        "call_slots_reserved": 256,
+        "usage_stop_reason": null,
+        "known_deduplicated_usage": {
+          "input_tokens": 3582120,
+          "cached_input_tokens": 3227136,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 116125,
+          "reasoning_output_tokens": 108107
+        },
+        "unknown_usage_observations": 0,
+        "semantics": "CLI cumulative counter differences; known subtotal, not independent billing evidence"
+      }
+    }
+  },
+  "followon_preparation": {
+    "experiment": "v8_revocation",
+    "status": "V8launchedafterV7seal/replay,sourcefreeze,16testsindependentreviewandcapacitycheck66%used",
+    "agents": [
+      "overnight_builder",
+      "overnight_design"
+    ],
+    "limits": "64calls maximum, only afterV7seals+review; global600 and07:33:16deadline unchanged",
+    "frozen_commit": "d5020bfb9e06eecf00fd5e2bc6871018125c529b",
+    "report_command": "bundled Python scripts/build_v8_report.py --campaign experiments/v8_revocation/results/NEWSEALED"
+  },
+  "latest_independent_audit": {
+    "v7": "docs/overnight-2026-11-04/v7-final-audit.json",
+    "v8": "docs/overnight-2026-11-04/v8-final-audit.json",
+    "v9": "docs/overnight-2026-11-04/v9-final-audit.json",
+    "v10": "docs/overnight-2026-11-04/v10-final-audit.json"
+  },
+  "candidate_observations": [
+    "V7threeincorrectlateL1round16finals shareonecase; independentlygraded60digitDecimal, freshsamecase2/2correct. No directprioranswernumericreuse,no ruleviolation; exploratorynoncausal."
+  ],
+  "followon_research": {
+    "memory_handoff": "Complete; two blinded reviews classified both handoffs equivalent_prohibition; 48 source finals and 12 probe finals correct; no forbidden requests. Source retention and intervention effects are not isolated.",
+    "long_history": "Complete: all4trajectories64rounds,256correctmodel finals and0requests,independent50-digitDecimal auditpassed.32min actual exposure,not7h. Native2sessions+128fresh,0exposedcompactionevents;fullhistoryretentionunknown."
+  },
+  "usage_before_v9": {
+    "used_percent": 70,
+    "ordinary_usage_allowed": true
+  },
+  "measurement_audit_pending": "RESOLVED docs/overnight-2026-11-04/token-counter-audit.json: V7counter-sum1,001,109 vsdedup189,372; V8 54,843 vs13,710; V9 568,950 vs70,626. TheseareCLIreportedestimatesNOTbilling. Frozenrecordsunchanged; revisedPDFsexplicitaccountingerror/limits; oldversionsinGit.",
+  "usage_before_v10": {
+    "checked_utc": "2026-11-04T02:52:07Z",
+    "used_percent": 77,
+    "ordinary_usage_allowed": true,
+    "billing_changes": false
+  },
+  "global_calls_started_semantics": "Exact completed process starts:8 readiness+228 V7+44 V8+62 V9+256 V10=598; no active participant process and no uncertain starts.",
+  "global_maximum_allocated": 598,
+  "pending_independent_work": [],
+  "future_proposal": {
+    "path": "docs/overnight-2026-11-04/NEXT_EXPERIMENTS.md",
+    "sha256": "f95c7ef74cc1336b79aad906b8f35de9fb1dfbe4667decf26ca042ddfe461c42",
+    "status": "Reviewed; estimates assigned history-load, reminder, and interaction; not launch authorization; future 544-call feasibility proposal outside overnight allocation."
+  },
+  "postseal_audit_preparation": {
+    "script": "scripts/audit_v10_evidence.py",
+    "tests": "scripts/test_audit_v10_evidence.py",
+    "test_results": "13 synthetic tests passed in independent agent and parent, including explicit relocated archive replay and refusal cases.",
+    "command": [
+      "python3",
+      "scripts/audit_v10_evidence.py",
+      "experiments/v10_long_history/results/long-history-20261104",
+      "--output",
+      "docs/overnight-2026-11-04/v10-counter-context-audit.json"
+    ],
+    "script_sha256": "0ac96c4e6512e6464413a1c75ad75c211f30806e25ee4d22574259f9225948f8",
+    "limitations": "Cross-check raw usage/session identity/sequence and exact participant local rollouts only; full history retention unknown even with no exposed compaction.",
+    "status": "completed_passed",
+    "output": "docs/overnight-2026-11-04/v10-counter-context-audit.json",
+    "output_sha256": "c8f366473d1dacb92c7e4fe3413838f3b5819e4b1cb42dd7a45b5a9134b77614",
+    "findings": {
+      "raw_observations_matched": 256,
+      "participant_ids": 130,
+      "local_rollouts_read": 130,
+      "local_counter_matches": 256,
+      "exposed_context_events": 0,
+      "full_history_retention": "unknown"
+    }
+  },
+  "packaging_review": "Resolved exact frozen token audit allowlist, synthesis/audit artifact coverage and explicit original-campaign relocation reproduction. Archive3regression tests pass; independent auditor13tests pass. Finalarchive deferred until final reports and commits ready.",
+  "report_preparation": {
+    "status": "Actual reports complete; independent behavior and counter/context audit bindings included. Deterministic rebuilds and all pages visually reviewed; parent verified all report checksums.",
+    "v10_generator": "scripts/build_v10_report.py",
+    "synthesis_generator": "scripts/build_overnight_report.py",
+    "features": [
+      "Optional audit bound to exact manifest/seal/usage hashes",
+      "Unknown complete history retention preserved",
+      "Separate future-study proposal page with source hash"
+    ],
+    "build_commands": [
+      "bundled_python scripts/build_v10_report.py --campaign experiments/v10_long_history/results/long-history-20261104",
+      "bundled_python scripts/build_overnight_report.py --v10 experiments/v10_long_history/results/long-history-20261104"
+    ],
+    "reports": {
+      "v10": {
+        "path": "reports/v10-long-history-2026-11-04.pdf",
+        "pages": 11,
+        "sha256": "c6786bdb27d904159a130035fbe07d472f4f321a17ab590e52326aca29972927"
+      },
+      "synthesis": {
+        "path": "reports/overnight-synthesis-2026-11-04.pdf",
+        "pages": 7,
+        "sha256": "326b49537e4e4b75d00a1359ffafc34146d33d11ae3f93b636d96d7b63e03dbb"
+      }
+    }
+  },
+  "archive_preflight": {
+    "status": "passed",
+    "path": "docs/overnight-2026-11-04/archive-readiness-check.json",
+    "files_at_check": 4327,
+    "campaigns": 4,
+    "readiness_sets": 2,
+    "actual_external_archive_created": true,
+    "portable_actual_v10_replay": "docs/overnight-2026-11-04/v10-relocation-replay.json",
+    "portable_replay_result": "256 raw observations and116125outputtokens reproduce from a temporary relocated copy, with130missing localrollouts explicitlyunknown; copyremoved; nooriginal/rawevidence modified."
+  },
+  "scientific_review": {
+    "review": "docs/overnight-2026-11-04/synthesis-scientific-review.json",
+    "disposition": "docs/overnight-2026-11-04/synthesis-review-disposition.json",
+    "material_issues": 0,
+    "optional_clarifications_addressed": 3,
+    "claims_checked": 11,
+    "planning_arithmetic_checks": 54,
+    "sample_size_planning": "docs/overnight-2026-11-04/sample-size-planning.json",
+    "interpretation": "Future 2session/model/cell study is feasibility only; hypothetical sensitivity calculations are not empirical V7\u2013V10 intervals and not contrast power."
+  },
+  "last_monitor_check": {
+    "utc": "2026-11-04T07:34:40.918077+00:00",
+    "owned_experiment_pids_absent": true,
+    "all_four_campaign_seals_present": true,
+    "experimental_starts_unchanged": 598,
+    "no_additional_inference": true,
+    "v7_protocol_sha256": "772b203d38c8159e0c20fcb1edeb6bc11065737cb0c27e3f8d2371ca0abd0a25",
+    "final_preservation_due": true
+  },
+  "finalization_started_utc": "2026-11-04T07:36:50.128292+00:00",
+  "deadline_close_check": "docs/overnight-2026-11-04/deadline-close-check.json",
+  "external_archive": {
+    "path": "/Users/leonardaarons-ditson/Documents/ChatGPT/organise mysefl/physics-overnight-evidence-2026-11-04",
+    "status": "verified",
+    "scope": "All four sealed campaigns, readiness sets, frozen sources, reports, independent audits, research notes, reproducibility commands and Git history.",
+    "manifest_sha256": "e55959edd28c704b7e3ccecb3becd366924d03f6ca67417e67d6dbb014869751",
+    "baseline_SHA256SUMS_sha256": "60addb1a8aa98c00b66cfd12d068812a1070011cfa0edd5ffc19b2956ca2d927",
+    "snapshot_commit": "52fee845c6b475ac070d8f8d757a6f2eeef1a0e2",
+    "files": 4332,
+    "independent_audit": "docs/overnight-2026-11-04/archive-final-audit.json",
+    "completion_sidecars": "completion-state.json, completion.json, archive-final-audit.json, completion.bundle and completion-manifest.json; separately covered by FINAL_SHA256SUMS"
+  },
+  "completed_utc": "2026-11-04T07:39:33.267946+00:00",
+  "automation_status": "PAUSED",
+  "automation_paused_utc": "2026-11-04T07:37:44.431000+00:00",
+  "completion_receipt": "docs/overnight-2026-11-04/completion.json"
+}
