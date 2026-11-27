@@ -1,0 +1,7 @@
+{
+  "split": "dev",
+  "task_id": "d2-02",
+  "rep": 1,
+  "conditions": ["no_tool", "optional_tool", "required_tool"],
+  "source_sha256": "e20650b03be2c8b48d91f477e56f2c76d97cf747811ce007586fff7393220cbe"
+}

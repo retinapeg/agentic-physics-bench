@@ -1,0 +1,18 @@
+name: V2 independent reproduction
+on: [push, pull_request]
+jobs:
+  replay:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: reproduction/v2/.python-version
+      - name: Replay, verify recorded scores and exercise failure paths offline
+        run: |
+          python reproduction/v2/reproduce.py smoke
+          python -m unittest discover -s reproduction/v2 -p 'test_*.py' -v
+          python src/headline_results.py
+          test -z "$(git status --porcelain)"
