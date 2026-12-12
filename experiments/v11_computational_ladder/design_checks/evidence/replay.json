@@ -1,0 +1,13 @@
+{
+  "equal_excluding_timings": true,
+  "original": {
+    "cells": 56,
+    "draws": 112000,
+    "untimed_sha256": "1786e4c03e13de9c4eb9e37aca0bb840c4e2688140da472f9d61814eb7ba22ef"
+  },
+  "replay": {
+    "cells": 56,
+    "draws": 112000,
+    "untimed_sha256": "1786e4c03e13de9c4eb9e37aca0bb840c4e2688140da472f9d61814eb7ba22ef"
+  }
+}

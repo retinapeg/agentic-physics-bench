@@ -1,0 +1,34 @@
+{
+  "arch": "arm64",
+  "candidates_per_step": 2000,
+  "handover": "22879aac5aca018a9a9a910c9d61c1114bfe804b",
+  "packages": {
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "protocol_sha256": "271d7f8e7c897761bc0782187c9afe0e95350bb77f81c4fe0795906f9d2dd270",
+  "python": "3.12.14",
+  "release": "25.5.0",
+  "sources": {
+    "../../../src/tasks.py": "834dd72a5c2784216b79176b54d026cb372af825b671889535735650d2beadf7",
+    "anchor.py": "020ef0eb7bc1c16c0dcdce8ba5b15a2377452e60bcac2cbb97449d5fa782b395",
+    "b_dynamics.py": "a1b76b44ce3752241fcd78629038719411e4cddb49a13b47857d9bd1ba03d93e",
+    "b_ising.py": "fe38ca3067c75c40c054fc3dee03fef56606352a6295421bd8f1d73a9a0a4519",
+    "b_lindblad.py": "e4a2b9ff53939fcee4d75f5715e41d2288be8c6c10748a6f5d5e7747233e5ab4",
+    "b_prompt.py": "cc52931358fd2dc30c105281f1328f7f264817c98e3bcd99ea4fae2f88bd0f90",
+    "b_quench.py": "84cb97a2a8398ab83690d62ebfb30af6c466fe65c2a22f8593cc07ecfded35d7",
+    "b_wells.py": "7fee17631d1d6b3fd8df536cb281cfa1d144eb62ed2ba144b19734c0f47e078a",
+    "common.py": "594b499ce90766dbfa6ca65e0a8bc61673d478372c924bcf18d8d1088d96936a",
+    "dynamics.py": "a514af2b2b017a882c006c0f111628630c508373000428f3b089961e1025ebac",
+    "ising.py": "353cab889d3229fbd805785d6d8c70041165f68e3dcde21d759a407098c74718",
+    "lindblad.py": "24a5f61586f45859d429c158c03bf1c6c4e940ccb72111a1494867db69e271ab",
+    "quench.py": "35ce5ff57b20a5a8c47002a9a3f1f644fcf9b367095a144f6f0f2f1ebe559e9b",
+    "run.py": "c69990f4ed520eac3854dbbb5953e922d13e4283b116cce3cc6a25703473a47f",
+    "trial.py": "ea385664c701c22d5cee85686ce1bebcf51b1d4142c996745120939895a1695a",
+    "wells.py": "d0f715960ef2478c0555aa2228cbb95c6799a74750a2510c26cc4d8bbe2e8d95"
+  },
+  "system": "Darwin",
+  "threads": 1,
+  "workers": 4
+}

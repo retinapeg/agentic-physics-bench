@@ -1,0 +1,777 @@
+{
+  "status": "offline design for review",
+  "output_tokens": 64000,
+  "level_steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "family": "F0",
+      "step": 1,
+      "role": "L1",
+      "name": "Velocity slope",
+      "scale": "absolute",
+      "tolerance": 0.01,
+      "narrow": false,
+      "shortcuts": [],
+      "evidence": "dev-design-F0-s1.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 1,
+      "role": "L1",
+      "name": "4×1 open u",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "ground",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s1.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 2,
+      "role": "L2",
+      "name": "2×3 open u",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "ground",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s2.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 3,
+      "role": "bridge",
+      "name": "2×4 open u",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "ground",
+        "high_temperature",
+        "mean_field",
+        "one",
+        "onsager",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s3.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 4,
+      "role": "bridge",
+      "name": "3×3 open c",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "high_temperature",
+        "mean_field",
+        "one",
+        "onsager",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s4.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 5,
+      "role": "L3",
+      "name": "3×3 torus c",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "high_temperature",
+        "mean_field",
+        "one",
+        "onsager",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s5.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 6,
+      "role": "L4",
+      "name": "4×4 torus c",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "high_temperature",
+        "mean_field",
+        "one",
+        "onsager",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s6.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 7,
+      "role": "L5",
+      "name": "4×4 torus Fisher",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "mean_field_beta_c",
+        "one",
+        "onsager_beta_c",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s7.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 8,
+      "role": "reserve",
+      "name": "4×5 torus Fisher",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "mean_field_beta_c",
+        "one",
+        "onsager_beta_c",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s8.jsonl.gz"
+    },
+    {
+      "family": "F1",
+      "step": 9,
+      "role": "reserve",
+      "name": "4×6 torus Fisher",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "mean_field_beta_c",
+        "one",
+        "onsager_beta_c",
+        "zero"
+      ],
+      "evidence": "dev-design-F1-s9.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 1,
+      "role": "L1",
+      "name": "N=2, uniform",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "initial",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s1.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 2,
+      "role": "L2",
+      "name": "N=3, staggered",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "initial",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s2.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 3,
+      "role": "bridge",
+      "name": "N=3, general",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s3.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 4,
+      "role": "bridge",
+      "name": "N=4, staggered",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s4.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 5,
+      "role": "L3",
+      "name": "N=4, general",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s5.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 6,
+      "role": "L4",
+      "name": "N=6, general",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s6.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 7,
+      "role": "L5",
+      "name": "N=8, general",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s7.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 8,
+      "role": "reserve",
+      "name": "N=9, general",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s8.jsonl.gz"
+    },
+    {
+      "family": "F2",
+      "step": 9,
+      "role": "reserve",
+      "name": "N=10, general",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "free",
+        "initial",
+        "short_time",
+        "uniform",
+        "zero"
+      ],
+      "evidence": "dev-design-F2-s9.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 1,
+      "role": "L1",
+      "name": "Decay",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial"
+      ],
+      "evidence": "dev-design-F3-s1.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 2,
+      "role": "L2",
+      "name": "Resonant drive",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial"
+      ],
+      "evidence": "dev-design-F3-s2.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 3,
+      "role": "bridge",
+      "name": "Detuned drive",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s3.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 4,
+      "role": "bridge",
+      "name": "Resonant + dephasing",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s4.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 5,
+      "role": "L3",
+      "name": "Detuned + dephasing",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s5.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 6,
+      "role": "L4",
+      "name": "Two coupled qubits",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "mean_field",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s6.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 7,
+      "role": "L5",
+      "name": "Three qubits",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "mean_field",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s7.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 8,
+      "role": "reserve",
+      "name": "Longer drive",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "mean_field",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s8.jsonl.gz"
+    },
+    {
+      "family": "F3",
+      "step": 9,
+      "role": "reserve",
+      "name": "Strong coupling",
+      "scale": "absolute",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "bare_ground",
+        "infinite_temperature",
+        "initial",
+        "mean_field",
+        "steady",
+        "undamped",
+        "undriven"
+      ],
+      "evidence": "dev-design-F3-s9.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 1,
+      "role": "L1",
+      "name": "Pendulum 1–2.2°",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s1.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 2,
+      "role": "L2",
+      "name": "Pendulum 45–90°",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s2.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 3,
+      "role": "bridge",
+      "name": "Pendulum 100–125°",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "one",
+        "small_angle",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s3.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 4,
+      "role": "bridge",
+      "name": "Pendulum 130–155°",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "one",
+        "small_angle",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s4.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 5,
+      "role": "L3",
+      "name": "Free Duffing",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "initial",
+        "linear",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s5.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 6,
+      "role": "L4",
+      "name": "Driven Duffing",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "initial",
+        "linear",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s6.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 7,
+      "role": "L5",
+      "name": "Orbit, mild (narrowed)",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": true,
+      "shortcuts": [
+        "circular",
+        "first_order",
+        "inverse_square",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-narrow-F4-s7.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 8,
+      "role": "reserve",
+      "name": "Orbit, moderate",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "circular",
+        "first_order",
+        "inverse_square",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s8.jsonl.gz"
+    },
+    {
+      "family": "F4",
+      "step": 9,
+      "role": "reserve",
+      "name": "Orbit, eccentric",
+      "scale": "relative",
+      "tolerance": 0.0001,
+      "narrow": false,
+      "shortcuts": [
+        "circular",
+        "first_order",
+        "inverse_square",
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-recheck-F4-s9.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 1,
+      "role": "L1",
+      "name": "Harmonic",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s1.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 2,
+      "role": "L2",
+      "name": "Weak quartic",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "one",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s2.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 3,
+      "role": "bridge",
+      "name": "Mild quartic",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "harmonic",
+        "one",
+        "pure_quartic",
+        "second_order",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s3.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 4,
+      "role": "bridge",
+      "name": "Moderate quartic",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "harmonic",
+        "one",
+        "pure_quartic",
+        "second_order",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s4.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 5,
+      "role": "L3",
+      "name": "Mixed well",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "harmonic",
+        "one",
+        "pure_quartic",
+        "second_order",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s5.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 6,
+      "role": "L4",
+      "name": "Asymmetric, n = 2–4",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "first_order",
+        "harmonic",
+        "one",
+        "pure_quartic",
+        "second_order",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s6.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 7,
+      "role": "L5",
+      "name": "Split, 1–1.25",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "instanton_1",
+        "instanton_2",
+        "instanton_3",
+        "one",
+        "pure_quartic",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s7.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 8,
+      "role": "reserve",
+      "name": "Split, 1.25–1.5",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "instanton_1",
+        "instanton_2",
+        "instanton_3",
+        "one",
+        "pure_quartic",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s8.jsonl.gz"
+    },
+    {
+      "family": "F5",
+      "step": 9,
+      "role": "reserve",
+      "name": "Split, 1.5–1.8",
+      "scale": "relative",
+      "tolerance": 0.001,
+      "narrow": false,
+      "shortcuts": [
+        "instanton_1",
+        "instanton_2",
+        "instanton_3",
+        "one",
+        "pure_quartic",
+        "zero"
+      ],
+      "evidence": "dev-design-F5-s9.jsonl.gz"
+    }
+  ]
+}

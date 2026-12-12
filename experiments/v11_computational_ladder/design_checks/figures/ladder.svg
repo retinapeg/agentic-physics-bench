@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1220" viewBox="0 0 1440 1220" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">The computational ladder across five physics families</title><desc id="desc">Median reference time in milliseconds on a logarithmic scale. Each step uses 2,000 development draws.</desc>
+<rect x="0.00" y="0.00" width="1440.00" height="1220.00" fill="#ffffff"/>
+<text x="36.00" y="47.00" font-size="33" font-weight="700" fill="#142e42" text-anchor="start">The computational ladder across five physics families</text>
+<text x="37.00" y="80.00" font-size="19" font-weight="400" fill="#455e70" text-anchor="start">Median reference time in milliseconds on a logarithmic scale. Each step uses 2,000 development draws.</text>
+<polyline points="43.00,114.00 90.00,114.00" fill="none" stroke="#006c9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="67.00" cy="114.00" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>Method A</title></circle>
+<text x="103.00" y="120.00" font-size="18" font-weight="700" fill="#142e42" text-anchor="start">Method A</text>
+<polyline points="222.00,114.00 269.00,114.00" fill="none" stroke="#b44815" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<rect x="240.00" y="108.00" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>Method B</title></rect>
+<text x="282.00" y="120.00" font-size="18" font-weight="700" fill="#142e42" text-anchor="start">Method B</text>
+<text x="425.00" y="120.00" font-size="18" font-weight="400" fill="#455e70" text-anchor="start">Dark columns mark the five starting levels. The other four positions allow calibration.</text>
+<rect x="243.00" y="142.00" width="127.00" height="51.00" fill="#142e42"/>
+<text x="306.50" y="162.00" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">S1</text>
+<text x="306.50" y="183.00" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">L1</text>
+<rect x="372.00" y="142.00" width="127.00" height="51.00" fill="#142e42"/>
+<text x="435.50" y="162.00" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">S2</text>
+<text x="435.50" y="183.00" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">L2</text>
+<rect x="501.00" y="142.00" width="127.00" height="51.00" fill="#eaf0f3"/>
+<text x="564.50" y="162.00" font-size="15" font-weight="400" fill="#455e70" text-anchor="middle">S3</text>
+<text x="564.50" y="183.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Bridge</text>
+<rect x="630.00" y="142.00" width="127.00" height="51.00" fill="#eaf0f3"/>
+<text x="693.50" y="162.00" font-size="15" font-weight="400" fill="#455e70" text-anchor="middle">S4</text>
+<text x="693.50" y="183.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Bridge</text>
+<rect x="759.00" y="142.00" width="127.00" height="51.00" fill="#142e42"/>
+<text x="822.50" y="162.00" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">S5</text>
+<text x="822.50" y="183.00" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">L3</text>
+<rect x="888.00" y="142.00" width="127.00" height="51.00" fill="#142e42"/>
+<text x="951.50" y="162.00" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">S6</text>
+<text x="951.50" y="183.00" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">L4</text>
+<rect x="1017.00" y="142.00" width="127.00" height="51.00" fill="#142e42"/>
+<text x="1080.50" y="162.00" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">S7</text>
+<text x="1080.50" y="183.00" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">L5</text>
+<rect x="1146.00" y="142.00" width="127.00" height="51.00" fill="#eaf0f3"/>
+<text x="1209.50" y="162.00" font-size="15" font-weight="400" fill="#455e70" text-anchor="middle">S8</text>
+<text x="1209.50" y="183.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Reserve</text>
+<rect x="1275.00" y="142.00" width="127.00" height="51.00" fill="#eaf0f3"/>
+<text x="1338.50" y="162.00" font-size="15" font-weight="400" fill="#455e70" text-anchor="middle">S9</text>
+<text x="1338.50" y="183.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Reserve</text>
+<text x="36.00" y="176.00" font-size="17" font-weight="700" fill="#455e70" text-anchor="start">Time per solve (ms)</text>
+<text x="36.00" y="245.00" font-size="17" font-weight="700" fill="#455e70" text-anchor="start">F1</text>
+<text x="36.00" y="271.00" font-size="19" font-weight="700" fill="#142e42" text-anchor="start">Ising lattice</text>
+<polyline points="242.00,302.20 1403.00,302.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="307.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.01</text>
+<polyline points="242.00,276.20 1403.00,276.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="281.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.1</text>
+<polyline points="242.00,250.20 1403.00,250.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="255.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">1</text>
+<polyline points="242.00,224.20 1403.00,224.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="229.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">10</text>
+<text x="306.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 × 1</text>
+<text x="306.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">chain · u</text>
+<text x="435.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">2 × 3</text>
+<text x="435.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">open · u</text>
+<text x="564.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">2 × 4</text>
+<text x="564.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">open · u</text>
+<text x="693.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 × 3</text>
+<text x="693.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">open · c</text>
+<text x="822.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 × 3</text>
+<text x="822.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">torus · c</text>
+<text x="951.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 × 4</text>
+<text x="951.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">torus · c</text>
+<text x="1080.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 × 4</text>
+<text x="1080.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">Fisher zero</text>
+<text x="1209.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 × 5</text>
+<text x="1209.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">Fisher zero</text>
+<text x="1338.50" y="339.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 × 6</text>
+<text x="1338.50" y="360.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">Fisher zero</text>
+<polyline points="301.50,304.84 430.50,304.23 559.50,303.28 688.50,301.52 817.50,301.25 946.50,300.83 1075.50,254.86 1204.50,249.72 1333.50,242.93" fill="none" stroke="#006c9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="301.50" cy="304.84" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S1 · A · 0.007917 ms</title></circle>
+<circle cx="430.50" cy="304.23" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S2 · A · 0.008355 ms</title></circle>
+<circle cx="559.50" cy="303.28" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S3 · A · 0.009084 ms</title></circle>
+<circle cx="688.50" cy="301.52" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S4 · A · 0.01063 ms</title></circle>
+<circle cx="817.50" cy="301.25" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S5 · A · 0.01087 ms</title></circle>
+<circle cx="946.50" cy="300.83" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S6 · A · 0.01129 ms</title></circle>
+<circle cx="1075.50" cy="254.86" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S7 · A · 0.6619 ms</title></circle>
+<circle cx="1204.50" cy="249.72" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S8 · A · 1.043 ms</title></circle>
+<circle cx="1333.50" cy="242.93" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F1 S9 · A · 1.905 ms</title></circle>
+<polyline points="311.50,299.24 440.50,297.40 569.50,296.13 698.50,292.12 827.50,284.75 956.50,283.24 1085.50,257.44 1214.50,254.95 1343.50,251.51" fill="none" stroke="#b44815" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<rect x="305.50" y="293.24" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S1 · B · 0.013 ms</title></rect>
+<rect x="434.50" y="291.40" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S2 · B · 0.01529 ms</title></rect>
+<rect x="563.50" y="290.13" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S3 · B · 0.01713 ms</title></rect>
+<rect x="692.50" y="286.12" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S4 · B · 0.02442 ms</title></rect>
+<rect x="821.50" y="278.75" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S5 · B · 0.0469 ms</title></rect>
+<rect x="950.50" y="277.24" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S6 · B · 0.05362 ms</title></rect>
+<rect x="1079.50" y="251.44" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S7 · B · 0.5266 ms</title></rect>
+<rect x="1208.50" y="248.95" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S8 · B · 0.6567 ms</title></rect>
+<rect x="1337.50" y="245.51" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F1 S9 · B · 0.8906 ms</title></rect>
+<polyline points="36.00,377.00 1404.00,377.00" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="36.00" y="429.00" font-size="17" font-weight="700" fill="#455e70" text-anchor="start">F2</text>
+<text x="36.00" y="455.00" font-size="19" font-weight="700" fill="#142e42" text-anchor="start">Spin quench</text>
+<polyline points="242.00,486.20 1403.00,486.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="491.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.01</text>
+<polyline points="242.00,460.20 1403.00,460.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="465.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.1</text>
+<polyline points="242.00,434.20 1403.00,434.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="439.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">1</text>
+<polyline points="242.00,408.20 1403.00,408.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="413.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">10</text>
+<text x="306.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">2 spins</text>
+<text x="306.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">uniform</text>
+<text x="435.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 spins</text>
+<text x="435.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">alternating</text>
+<text x="564.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 spins</text>
+<text x="564.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">general</text>
+<text x="693.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 spins</text>
+<text x="693.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">alternating</text>
+<text x="822.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">4 spins</text>
+<text x="822.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">general</text>
+<text x="951.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">6 spins</text>
+<text x="951.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">general</text>
+<text x="1080.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">8 spins</text>
+<text x="1080.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">general</text>
+<text x="1209.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">9 spins</text>
+<text x="1209.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">general</text>
+<text x="1338.50" y="523.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">10 spins</text>
+<text x="1338.50" y="544.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">general</text>
+<polyline points="301.50,479.03 430.50,477.82 559.50,477.82 688.50,476.26 817.50,476.26 946.50,466.63 1075.50,444.54 1204.50,433.16 1333.50,414.93" fill="none" stroke="#006c9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="301.50" cy="479.03" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S1 · A · 0.01887 ms</title></circle>
+<circle cx="430.50" cy="477.82" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S2 · A · 0.021 ms</title></circle>
+<circle cx="559.50" cy="477.82" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S3 · A · 0.021 ms</title></circle>
+<circle cx="688.50" cy="476.26" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S4 · A · 0.02413 ms</title></circle>
+<circle cx="817.50" cy="476.26" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S5 · A · 0.02413 ms</title></circle>
+<circle cx="946.50" cy="466.63" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S6 · A · 0.05658 ms</title></circle>
+<circle cx="1075.50" cy="444.54" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S7 · A · 0.4001 ms</title></circle>
+<circle cx="1204.50" cy="433.16" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S8 · A · 1.097 ms</title></circle>
+<circle cx="1333.50" cy="414.93" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F2 S9 · A · 5.51 ms</title></circle>
+<polyline points="311.50,459.88 440.50,453.68 569.50,454.12 698.50,451.92 827.50,448.66 956.50,444.65 1085.50,440.79 1214.50,437.26 1343.50,431.73" fill="none" stroke="#b44815" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<rect x="305.50" y="453.88" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S1 · B · 0.1029 ms</title></rect>
+<rect x="434.50" y="447.68" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S2 · B · 0.1782 ms</title></rect>
+<rect x="563.50" y="448.12" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S3 · B · 0.1714 ms</title></rect>
+<rect x="692.50" y="445.92" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S4 · B · 0.2082 ms</title></rect>
+<rect x="821.50" y="442.66" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S5 · B · 0.2779 ms</title></rect>
+<rect x="950.50" y="438.65" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S6 · B · 0.3963 ms</title></rect>
+<rect x="1079.50" y="434.79" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S7 · B · 0.5578 ms</title></rect>
+<rect x="1208.50" y="431.26" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S8 · B · 0.7628 ms</title></rect>
+<rect x="1337.50" y="425.73" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F2 S9 · B · 1.244 ms</title></rect>
+<polyline points="36.00,561.00 1404.00,561.00" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="36.00" y="613.00" font-size="17" font-weight="700" fill="#455e70" text-anchor="start">F3</text>
+<text x="36.00" y="639.00" font-size="19" font-weight="700" fill="#142e42" text-anchor="start">Open qubits</text>
+<polyline points="242.00,670.20 1403.00,670.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="675.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.01</text>
+<polyline points="242.00,644.20 1403.00,644.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="649.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.1</text>
+<polyline points="242.00,618.20 1403.00,618.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="623.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">1</text>
+<polyline points="242.00,592.20 1403.00,592.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="597.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">10</text>
+<text x="306.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">1 qubit</text>
+<text x="306.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">decay</text>
+<text x="435.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">1 qubit</text>
+<text x="435.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">resonant</text>
+<text x="564.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">1 qubit</text>
+<text x="564.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">detuned</text>
+<text x="693.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">1 qubit</text>
+<text x="693.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">dephasing</text>
+<text x="822.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">1 qubit</text>
+<text x="822.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">both effects</text>
+<text x="951.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">2 qubits</text>
+<text x="951.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">coupled</text>
+<text x="1080.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 qubits</text>
+<text x="1080.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">coupled</text>
+<text x="1209.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 qubits</text>
+<text x="1209.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">longer drive</text>
+<text x="1338.50" y="707.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">3 qubits</text>
+<text x="1338.50" y="728.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">stronger J</text>
+<polyline points="301.50,658.93 430.50,658.39 559.50,657.77 688.50,658.00 817.50,657.93 946.50,650.01 1075.50,626.46 1204.50,626.25 1333.50,625.74" fill="none" stroke="#006c9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="301.50" cy="658.93" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S1 · A · 0.02712 ms</title></circle>
+<circle cx="430.50" cy="658.39" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S2 · A · 0.02846 ms</title></circle>
+<circle cx="559.50" cy="657.77" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S3 · A · 0.03006 ms</title></circle>
+<circle cx="688.50" cy="658.00" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S4 · A · 0.02946 ms</title></circle>
+<circle cx="817.50" cy="657.93" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S5 · A · 0.02965 ms</title></circle>
+<circle cx="946.50" cy="650.01" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S6 · A · 0.05979 ms</title></circle>
+<circle cx="1075.50" cy="626.46" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S7 · A · 0.4814 ms</title></circle>
+<circle cx="1204.50" cy="626.25" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S8 · A · 0.4901 ms</title></circle>
+<circle cx="1333.50" cy="625.74" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F3 S9 · A · 0.5127 ms</title></circle>
+<polyline points="311.50,620.59 440.50,610.34 569.50,607.36 698.50,607.26 827.50,605.45 956.50,599.39 1085.50,593.06 1214.50,590.01 1343.50,587.59" fill="none" stroke="#b44815" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<rect x="305.50" y="614.59" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S1 · B · 0.8096 ms</title></rect>
+<rect x="434.50" y="604.34" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S2 · B · 2.007 ms</title></rect>
+<rect x="563.50" y="601.36" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S3 · B · 2.611 ms</title></rect>
+<rect x="692.50" y="601.26" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S4 · B · 2.634 ms</title></rect>
+<rect x="821.50" y="599.45" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S5 · B · 3.094 ms</title></rect>
+<rect x="950.50" y="593.39" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S6 · B · 5.291 ms</title></rect>
+<rect x="1079.50" y="587.06" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S7 · B · 9.268 ms</title></rect>
+<rect x="1208.50" y="584.01" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S8 · B · 12.14 ms</title></rect>
+<rect x="1337.50" y="581.59" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F3 S9 · B · 15.04 ms</title></rect>
+<polyline points="36.00,745.00 1404.00,745.00" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="36.00" y="797.00" font-size="17" font-weight="700" fill="#455e70" text-anchor="start">F4</text>
+<text x="36.00" y="823.00" font-size="19" font-weight="700" fill="#142e42" text-anchor="start">Classical motion</text>
+<polyline points="242.00,854.20 1403.00,854.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="859.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.01</text>
+<polyline points="242.00,828.20 1403.00,828.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="833.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.1</text>
+<polyline points="242.00,802.20 1403.00,802.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="807.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">1</text>
+<polyline points="242.00,776.20 1403.00,776.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="781.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">10</text>
+<text x="306.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Pendulum</text>
+<text x="306.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">1–2.2°</text>
+<text x="435.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Pendulum</text>
+<text x="435.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">45–90°</text>
+<text x="564.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Pendulum</text>
+<text x="564.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">100–125°</text>
+<text x="693.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Pendulum</text>
+<text x="693.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">130–155°</text>
+<text x="822.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Duffing</text>
+<text x="822.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">free</text>
+<text x="951.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Duffing</text>
+<text x="951.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">driven</text>
+<text x="1080.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Orbit</text>
+<text x="1080.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">mild</text>
+<text x="1209.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Orbit</text>
+<text x="1209.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">moderate</text>
+<text x="1338.50" y="891.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Orbit</text>
+<text x="1338.50" y="912.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">eccentric</text>
+<polyline points="301.50,799.11 430.50,793.86 559.50,793.27 688.50,790.11 817.50,783.34 946.50,778.83 1075.50,782.86 1204.50,779.67 1333.50,779.48" fill="none" stroke="#006c9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="301.50" cy="799.11" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S1 · A · 1.315 ms</title></circle>
+<circle cx="430.50" cy="793.86" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S2 · A · 2.094 ms</title></circle>
+<circle cx="559.50" cy="793.27" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S3 · A · 2.205 ms</title></circle>
+<circle cx="688.50" cy="790.11" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S4 · A · 2.917 ms</title></circle>
+<circle cx="817.50" cy="783.34" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S5 · A · 5.315 ms</title></circle>
+<circle cx="946.50" cy="778.83" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S6 · A · 7.92 ms</title></circle>
+<circle cx="1075.50" cy="782.86" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S7 · A · 5.547 ms</title></circle>
+<circle cx="1204.50" cy="779.67" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S8 · A · 7.357 ms</title></circle>
+<circle cx="1333.50" cy="779.48" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F4 S9 · A · 7.481 ms</title></circle>
+<polyline points="311.50,783.60 440.50,778.66 569.50,777.24 698.50,775.28 827.50,773.79 956.50,766.88 1085.50,780.44 1214.50,778.62 1343.50,780.24" fill="none" stroke="#b44815" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<rect x="305.50" y="777.60" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S1 · B · 5.191 ms</title></rect>
+<rect x="434.50" y="772.66" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S2 · B · 8.041 ms</title></rect>
+<rect x="563.50" y="771.24" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S3 · B · 9.123 ms</title></rect>
+<rect x="692.50" y="769.28" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S4 · B · 10.85 ms</title></rect>
+<rect x="821.50" y="767.79" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S5 · B · 12.38 ms</title></rect>
+<rect x="950.50" y="760.88" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S6 · B · 22.82 ms</title></rect>
+<rect x="1079.50" y="774.44" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S7 · B · 6.869 ms</title></rect>
+<rect x="1208.50" y="772.62" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S8 · B · 8.07 ms</title></rect>
+<rect x="1337.50" y="774.24" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F4 S9 · B · 6.993 ms</title></rect>
+<polyline points="36.00,929.00 1404.00,929.00" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="36.00" y="981.00" font-size="17" font-weight="700" fill="#455e70" text-anchor="start">F5</text>
+<text x="36.00" y="1007.00" font-size="19" font-weight="700" fill="#142e42" text-anchor="start">Bound states</text>
+<polyline points="242.00,1038.20 1403.00,1038.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="1043.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.01</text>
+<polyline points="242.00,1012.20 1403.00,1012.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="1017.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">0.1</text>
+<polyline points="242.00,986.20 1403.00,986.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="991.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">1</text>
+<polyline points="242.00,960.20 1403.00,960.20" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="230.00" y="965.20" font-size="15" font-weight="400" fill="#455e70" text-anchor="end">10</text>
+<text x="306.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Harmonic</text>
+<text x="306.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">n = 0–3</text>
+<text x="435.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Quartic</text>
+<text x="435.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">weak</text>
+<text x="564.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Quartic</text>
+<text x="564.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">mild</text>
+<text x="693.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Quartic</text>
+<text x="693.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">moderate</text>
+<text x="822.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Mixed well</text>
+<text x="822.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">n = 0</text>
+<text x="951.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Asymmetric</text>
+<text x="951.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">n = 2–4</text>
+<text x="1080.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Splitting</text>
+<text x="1080.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">1.0–1.25</text>
+<text x="1209.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Splitting</text>
+<text x="1209.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">1.25–1.5</text>
+<text x="1338.50" y="1075.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="middle">Splitting</text>
+<text x="1338.50" y="1096.00" font-size="16" font-weight="400" fill="#455e70" text-anchor="middle">1.5–1.8</text>
+<polyline points="301.50,972.27 430.50,974.82 559.50,974.21 688.50,974.82 817.50,973.54 946.50,970.90 1075.50,972.58 1204.50,972.26 1333.50,972.78" fill="none" stroke="#006c9e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="301.50" cy="972.27" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S1 · A · 3.433 ms</title></circle>
+<circle cx="430.50" cy="974.82" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S2 · A · 2.739 ms</title></circle>
+<circle cx="559.50" cy="974.21" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S3 · A · 2.892 ms</title></circle>
+<circle cx="688.50" cy="974.82" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S4 · A · 2.74 ms</title></circle>
+<circle cx="817.50" cy="973.54" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S5 · A · 3.069 ms</title></circle>
+<circle cx="946.50" cy="970.90" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S6 · A · 3.875 ms</title></circle>
+<circle cx="1075.50" cy="972.58" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S7 · A · 3.342 ms</title></circle>
+<circle cx="1204.50" cy="972.26" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S8 · A · 3.438 ms</title></circle>
+<circle cx="1333.50" cy="972.78" r="6" fill="#006c9e" stroke="white" stroke-width="1.3"><title>F5 S9 · A · 3.282 ms</title></circle>
+<polyline points="311.50,960.72 440.50,963.39 569.50,962.17 698.50,964.03 827.50,962.18 956.50,961.49 1085.50,954.10 1214.50,953.46 1343.50,954.41" fill="none" stroke="#b44815" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 5"/>
+<rect x="305.50" y="954.72" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S1 · B · 9.549 ms</title></rect>
+<rect x="434.50" y="957.39" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S2 · B · 7.542 ms</title></rect>
+<rect x="563.50" y="956.17" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S3 · B · 8.397 ms</title></rect>
+<rect x="692.50" y="958.03" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S4 · B · 7.127 ms</title></rect>
+<rect x="821.50" y="956.18" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S5 · B · 8.391 ms</title></rect>
+<rect x="950.50" y="955.49" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S6 · B · 8.918 ms</title></rect>
+<rect x="1079.50" y="948.10" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S7 · B · 17.17 ms</title></rect>
+<rect x="1208.50" y="947.46" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S8 · B · 18.16 ms</title></rect>
+<rect x="1337.50" y="948.41" width="12" height="12" fill="#b44815" stroke="white" stroke-width="1.3"><title>F5 S9 · B · 16.69 ms</title></rect>
+<polyline points="36.00,1113.00 1404.00,1113.00" fill="none" stroke="#c9d5dc" stroke-width="1" stroke-linejoin="round"/>
+<text x="36.00" y="1144.00" font-size="17" font-weight="400" fill="#455e70" text-anchor="start">u is energy per spin and c is heat capacity per spin. Splitting labels give the barrier depth in units of ℏω.</text>
+<text x="36.00" y="1172.00" font-size="17" font-weight="400" fill="#455e70" text-anchor="start">Times include the nominal solve and B’s text parsing. Conditioning, shortcut tests and extra quadrature are separate.</text>
+<text x="36.00" y="1200.00" font-size="17" font-weight="700" fill="#142e42" text-anchor="start">Reference cost depends on the algorithm and hardware. Model difficulty remains unmeasured.</text>
+</svg>
